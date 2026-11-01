@@ -1,8 +1,8 @@
 {
   "_metadata": {
-    "last_updated": "2026-10-21 11:23 UTC",
-    "trainer_count": 57,
-    "total_topics": 4383,
+    "last_updated": "2026-11-01 12:51 UTC",
+    "trainer_count": 58,
+    "total_topics": 4460,
     "source": "pokemon-masters-ex-game.fandom.com",
     "scraper_version": "2.0",
     "errors": []
@@ -3449,6 +3449,136 @@
           "The PML",
           "Veteran Trainers",
           "Weather"
+        ]
+      }
+    }
+  },
+  "Korrina": {
+    "name": "Korrina",
+    "tiers": {
+      "Interesting": {
+        "Pokemon": [
+          "Bug types",
+          "Dragon types",
+          "Grass types",
+          "Ho-Oh",
+          "Ice types",
+          "Normal types",
+          "Rock types",
+          "Ultra Beasts",
+          "Water types"
+        ],
+        "Items": [
+          "Dynamax Bands",
+          "PokéNavs"
+        ],
+        "Friends": [
+          "Clavell",
+          "Sonia"
+        ],
+        "Hobbies": [
+          "Collecting stones",
+          "Math",
+          "Pokéathlons",
+          "Stars"
+        ],
+        "Fashion": [
+          "Glasses",
+          "Lab coats",
+          "Suits"
+        ],
+        "Places": [
+          "Forests",
+          "Hammerlocke Stadium",
+          "Quiet places",
+          "The Battle Tower"
+        ],
+        "Other": [
+          "Captains",
+          "Ghosts",
+          "Ninjas",
+          "Snow",
+          "Windmills"
+        ]
+      },
+      "Exciting": {
+        "Pokemon": [
+          "Flying types",
+          "Pokémon behavior"
+        ],
+        "Items": [
+          "Potions",
+          "Rare Candy"
+        ],
+        "Friends": [
+          "Dexio",
+          "Sina"
+        ],
+        "Hobbies": [
+          "Cooking",
+          "Festivals",
+          "Sweets",
+          "Tidying up"
+        ],
+        "Fashion": [
+          "Fashion"
+        ],
+        "Places": [
+          "Parfum Palace",
+          "Ruins",
+          "Vaniville Town"
+        ],
+        "Other": [
+          "Colors",
+          "Parades",
+          "The Elite Four",
+          "Weather"
+        ]
+      },
+      "Super Exciting": {
+        "Pokemon": [
+          "Fighting types",
+          "How to get stronger",
+          "Lucario",
+          "Pokémon battles"
+        ],
+        "Items": [
+          "Mega Stones",
+          "Shalour Sables",
+          "The Rumble Badge"
+        ],
+        "Friends": [
+          "Calem",
+          "Family",
+          "Serena"
+        ],
+        "Hobbies": [
+          "Adventure",
+          "Competitions",
+          "Roller Skates",
+          "Tough training"
+        ],
+        "Fashion": [
+          "Hairstyles",
+          "Helmets",
+          "Sporty clothes"
+        ],
+        "Places": [
+          "Bustling places",
+          "Pasio",
+          "The Battle Chateau",
+          "The Kalos region",
+          "The ocean",
+          "The Tower of Mastery",
+          "Trainer Lodge"
+        ],
+        "Other": [
+          "Gym Leaders",
+          "Hating to lose",
+          "Mega Evolution",
+          "Partner Pokémon",
+          "The PML",
+          "Veteran Trainers"
         ]
       }
     }

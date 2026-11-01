@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "date": "2026-11-01 12:51 UTC",
+      "trainer_count": 58,
+      "change_count": 1,
+      "changes": [
+        {
+          "type": "new_trainer",
+          "trainer": "Korrina",
+          "details": "3 tiers, 77 topics"
+        }
+      ]
+    },
+    {
       "date": "2026-09-11 10:50 UTC",
       "trainer_count": 57,
       "change_count": 1,
