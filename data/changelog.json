@@ -1,6 +1,23 @@
 {
   "updates": [
     {
+      "date": "2026-12-02 01:35 UTC",
+      "trainer_count": 60,
+      "change_count": 2,
+      "changes": [
+        {
+          "type": "new_trainer",
+          "trainer": "Bede",
+          "details": "3 tiers, 76 topics"
+        },
+        {
+          "type": "new_trainer",
+          "trainer": "Miriam",
+          "details": "3 tiers, 77 topics"
+        }
+      ]
+    },
+    {
       "date": "2026-11-01 12:51 UTC",
       "trainer_count": 58,
       "change_count": 1,

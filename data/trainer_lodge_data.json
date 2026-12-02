@@ -1,8 +1,8 @@
 {
   "_metadata": {
-    "last_updated": "2026-11-21 14:23 UTC",
-    "trainer_count": 58,
-    "total_topics": 4460,
+    "last_updated": "2026-12-02 01:35 UTC",
+    "trainer_count": 60,
+    "total_topics": 4613,
     "source": "pokemon-masters-ex-game.fandom.com",
     "scraper_version": "2.0",
     "errors": []
@@ -637,6 +637,135 @@
           "Dancing",
           "Partner Pokémon",
           "Word choice"
+        ]
+      }
+    }
+  },
+  "Bede": {
+    "name": "Bede",
+    "tiers": {
+      "Interesting": {
+        "Pokemon": [
+          "Bug types",
+          "Dragon types",
+          "Flying types",
+          "Grass types",
+          "Ice types",
+          "Kyogre",
+          "Morpeko",
+          "Normal types",
+          "Rock types",
+          "Water types"
+        ],
+        "Items": [
+          "Herba Mystica",
+          "Lumiose Galettes"
+        ],
+        "Friends": [
+          "Giacomo",
+          "Mela"
+        ],
+        "Hobbies": [
+          "Ogre Oustin'",
+          "Pokéathlons",
+          "Roller Skates",
+          "Sweets"
+        ],
+        "Fashion": [
+          "Formal clothes",
+          "Glasses",
+          "Helmets"
+        ],
+        "Places": [
+          "Ruins",
+          "The Hisui region",
+          "The Unova region"
+        ],
+        "Other": [
+          "Mega Evolution",
+          "Ninjas",
+          "Snow",
+          "The Elite Four",
+          "The Galaxy Expedition Team"
+        ]
+      },
+      "Exciting": {
+        "Pokemon": [
+          "Cute Pokémon"
+        ],
+        "Items": [
+          "Rare Candy",
+          "Rotom Phones"
+        ],
+        "Friends": [
+          "Melony",
+          "Sonia"
+        ],
+        "Hobbies": [
+          "Adventure",
+          "Exercise",
+          "Festivals",
+          "Music"
+        ],
+        "Fashion": [
+          "Sporty clothes"
+        ],
+        "Places": [
+          "Bustling places",
+          "Forests",
+          "Hulbury",
+          "Quiet places",
+          "The ocean"
+        ],
+        "Other": [
+          "Ghosts",
+          "Parades",
+          "Weather",
+          "Windmills"
+        ]
+      },
+      "Super Exciting": {
+        "Pokemon": [
+          "Fairy types",
+          "Hatterene",
+          "How to get stronger",
+          "Pokémon battles"
+        ],
+        "Items": [
+          "Dynamax Bands",
+          "Gym Badges",
+          "Wishing Stars"
+        ],
+        "Friends": [
+          "Oleana",
+          "Opal",
+          "Rose"
+        ],
+        "Hobbies": [
+          "Competitions",
+          "Pink",
+          "Stars",
+          "Stylish things"
+        ],
+        "Fashion": [
+          "Accessories",
+          "Fashion",
+          "Hairstyles"
+        ],
+        "Places": [
+          "Hammerlocke",
+          "Pasio",
+          "The Galar region",
+          "Trainer Lodge",
+          "Wyndon"
+        ],
+        "Other": [
+          "Gym Leaders",
+          "Hating to lose",
+          "Partner Pokémon",
+          "The Dynamax phenomenon",
+          "The PML",
+          "Veteran Trainers"
         ]
       }
     }
@@ -4993,6 +5122,136 @@
           "Partner Pokémon",
           "Secret Bases",
           "The PML"
+        ]
+      }
+    }
+  },
+  "Miriam": {
+    "name": "Miriam",
+    "tiers": {
+      "Interesting": {
+        "Pokemon": [
+          "Bug types",
+          "Dragon types",
+          "Flying types",
+          "Grass types",
+          "Ice types",
+          "Normal types",
+          "Rebellious-looking Pokémon",
+          "Rock types"
+        ],
+        "Items": [
+          "Gym Badges",
+          "Pokégear"
+        ],
+        "Friends": [
+          "Guzma",
+          "Steven"
+        ],
+        "Hobbies": [
+          "Pokéathlons",
+          "Tests",
+          "Tough training"
+        ],
+        "Fashion": [
+          "Headphones",
+          "Helmets",
+          "Sporty clothes"
+        ],
+        "Places": [
+          "Artificial islands",
+          "Forests",
+          "The Battle Tower"
+        ],
+        "Other": [
+          "Ninjas",
+          "Team Rocket",
+          "The Ginkgo Guild",
+          "Windmills"
+        ]
+      },
+      "Exciting": {
+        "Pokemon": [
+          "Pokémon battles",
+          "Pokémon behavior",
+          "Water types"
+        ],
+        "Items": [
+          "Herba Mystica",
+          "Rotom Phones"
+        ],
+        "Friends": [
+          "Arven",
+          "Eri"
+        ],
+        "Hobbies": [
+          "Adventure",
+          "Cooking",
+          "Stars",
+          "Visiting cafés"
+        ],
+        "Fashion": [
+          "Casual clothes"
+        ],
+        "Places": [
+          "Blueberry Academy",
+          "Bustling places",
+          "Ruins",
+          "The ocean",
+          "The Unova region"
+        ],
+        "Other": [
+          "Ghosts",
+          "Smiling",
+          "Snow",
+          "Team Star",
+          "The PML"
+        ]
+      },
+      "Super Exciting": {
+        "Pokemon": [
+          "Cute Pokémon",
+          "Love for Pokémon",
+          "Poison types",
+          "Toxapex"
+        ],
+        "Items": [
+          "Max Revives",
+          "Stethoscopes",
+          "Tera Orbs"
+        ],
+        "Friends": [
+          "Dendra",
+          "Florian",
+          "Juliana"
+        ],
+        "Hobbies": [
+          "Chitchat",
+          "Festivals",
+          "Stylish things",
+          "Sweets",
+          "Work"
+        ],
+        "Fashion": [
+          "Accessories",
+          "Barrettes",
+          "Lab coats"
+        ],
+        "Places": [
+          "Mesagoza",
+          "Pasio",
+          "Quiet places",
+          "The nurse's office",
+          "The Paldea region",
+          "Trainer Lodge"
+        ],
+        "Other": [
+          "Dreams",
+          "Helping people",
+          "Parades",
+          "Partner Pokémon",
+          "Terastallizing",
+          "Veteran Trainers"
         ]
       }
     }
